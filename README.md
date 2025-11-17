@@ -6,22 +6,6 @@ Sistema simples e didático para gerenciamento de comandas de restaurante desenv
 **Instituição**: Universidade Paranaense - Unipar  
 **Trabalho Acadêmico**
 
-## 📚 Documentação
-
-- **[GUIA_USO.md](GUIA_USO.md)** - Guia completo passo a passo para usar o sistema pela primeira vez
-- **[AUTOR.md](AUTOR.md)** - Informações sobre o autor e o projeto
-- **[INSTRUCOES_POSTMAN.md](INSTRUCOES_POSTMAN.md)** - Instruções para importar e usar a collection do Postman
-- **README.md** - Este arquivo com informações técnicas e visão geral
-
-## 📮 Collection do Postman
-
-Para facilitar os testes, foi criada uma collection completa do Postman:
-
-- **Postman_Collection.json** - Collection com todos os 9 endpoints (7 principais + 2 extras)
-- **Postman_Environment.json** - Variáveis de ambiente pré-configuradas
-
-**Como usar**: Importe os arquivos no Postman seguindo as instruções em [INSTRUCOES_POSTMAN.md](INSTRUCOES_POSTMAN.md)
-
 ## Requisitos Implementados
 
 ✅ **CRUD completo com persistência no banco de dados** - CRUD de Produtos implementado
